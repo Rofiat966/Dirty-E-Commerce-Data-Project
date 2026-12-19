@@ -1,0 +1,41 @@
+EDA SCHEMA COMPARISON
+
+Files inspected: 21
+Different column structures: 9
+
+STRUCTURE 1
+Columns: discount, goods-title-link, goods-title-link--jump, goods-title-link--jump href, price, rank-sub, rank-title, selling_proposition
+Files: us-shein-appliances-3987.csv, us-shein-jewelry_and_accessories-3548.csv, us-shein-office_and_school_supplies-4233.csv, us-shein-tools_and_home_improvement-3903.csv
+
+STRUCTURE 2
+Columns: discount, goods-title-link, goods-title-link--jump, goods-title-link--jump href, price, selling_proposition
+Files: us-shein-automotive-4110.csv
+
+STRUCTURE 3
+Columns: color-count, discount, goods-title-link, goods-title-link--jump, goods-title-link--jump href, price, selling_proposition
+Files: us-shein-baby_and_maternity-4433.csv
+
+STRUCTURE 4
+Columns: color-count, discount, goods-title-link, goods-title-link--jump, goods-title-link--jump href, price, rank-sub, rank-title, selling_proposition
+Files: us-shein-bags_and_luggage-4299.csv, us-shein-beauty_and_health-4267.csv, us-shein-curve-2849.csv, us-shein-electronics-4395.csv, us-shein-home_textile-3883.csv, us-shein-kids-4314.csv, us-shein-shoes-4381.csv, us-shein-underwear_and_sleepwear-4019.csv
+
+STRUCTURE 5
+Columns: discount, goods-title-link, price, rank-sub, rank-title, selling_proposition
+Files: us-shein-home_and_kitchen-3719.csv, us-shein-toys_and_games-3577.csv
+
+STRUCTURE 6
+Columns: color-count, discount, goods-title-link, price, rank-sub, rank-title, selling_proposition
+Files: us-shein-mens_clothes-1891.csv
+
+STRUCTURE 7
+Columns: blackfridaybelts-bg src, blackfridaybelts-content, color-count, discount, goods-title-link, goods-title-link--jump, goods-title-link--jump href, price, rank-sub, rank-title, selling_proposition
+Files: us-shein-pet_supplies-4083.csv, us-shein-sports_and_outdoors-3853.csv
+
+STRUCTURE 8
+Columns: color-count, discount, goods-title-link, goods-title-link--jump, goods-title-link--jump href, price, rank-sub, rank-title
+Files: us-shein-swimwear-3761.csv
+
+STRUCTURE 9
+Columns: color-count, discount, goods-title-link, price, product-locatelabels-img src, rank-sub, rank-title, selling_proposition
+Files: us-shein-womens_clothing-4620.csv
+

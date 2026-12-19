@@ -1,0 +1,30 @@
+
+# Temporary Microsoft Office files
+~$*
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Temporary and log files
+*.log
+*.tmp
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# VS Code personal workspace settings
+.vscode/

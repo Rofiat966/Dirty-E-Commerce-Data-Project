@@ -1,0 +1,175 @@
+File,Column,Missing_Values,Missing_Percentage
+us-shein-appliances-3987.csv,goods-title-link--jump,3946,99.0
+us-shein-appliances-3987.csv,goods-title-link--jump href,3946,99.0
+us-shein-appliances-3987.csv,rank-title,3427,85.98
+us-shein-appliances-3987.csv,rank-sub,3427,85.98
+us-shein-appliances-3987.csv,price,0,0.0
+us-shein-appliances-3987.csv,discount,1527,38.31
+us-shein-appliances-3987.csv,selling_proposition,2625,65.86
+us-shein-appliances-3987.csv,goods-title-link,40,1.0
+us-shein-automotive-4110.csv,goods-title-link--jump,4069,99.03
+us-shein-automotive-4110.csv,goods-title-link--jump href,4069,99.03
+us-shein-automotive-4110.csv,price,0,0.0
+us-shein-automotive-4110.csv,discount,2736,66.59
+us-shein-automotive-4110.csv,selling_proposition,1235,30.06
+us-shein-automotive-4110.csv,goods-title-link,40,0.97
+us-shein-baby_and_maternity-4433.csv,goods-title-link--jump,4394,99.14
+us-shein-baby_and_maternity-4433.csv,goods-title-link--jump href,4394,99.14
+us-shein-baby_and_maternity-4433.csv,selling_proposition,931,21.01
+us-shein-baby_and_maternity-4433.csv,price,0,0.0
+us-shein-baby_and_maternity-4433.csv,discount,1633,36.85
+us-shein-baby_and_maternity-4433.csv,color-count,3341,75.38
+us-shein-baby_and_maternity-4433.csv,goods-title-link,38,0.86
+us-shein-bags_and_luggage-4299.csv,color-count,2506,58.31
+us-shein-bags_and_luggage-4299.csv,goods-title-link--jump,4259,99.09
+us-shein-bags_and_luggage-4299.csv,goods-title-link--jump href,4259,99.09
+us-shein-bags_and_luggage-4299.csv,selling_proposition,646,15.03
+us-shein-bags_and_luggage-4299.csv,price,0,0.0
+us-shein-bags_and_luggage-4299.csv,discount,145,3.37
+us-shein-bags_and_luggage-4299.csv,rank-title,3893,90.58
+us-shein-bags_and_luggage-4299.csv,rank-sub,3893,90.58
+us-shein-bags_and_luggage-4299.csv,goods-title-link,39,0.91
+us-shein-beauty_and_health-4267.csv,goods-title-link--jump,4227,99.09
+us-shein-beauty_and_health-4267.csv,goods-title-link--jump href,4227,99.09
+us-shein-beauty_and_health-4267.csv,selling_proposition,1009,23.65
+us-shein-beauty_and_health-4267.csv,price,0,0.0
+us-shein-beauty_and_health-4267.csv,discount,282,6.61
+us-shein-beauty_and_health-4267.csv,color-count,3060,71.73
+us-shein-beauty_and_health-4267.csv,rank-title,3428,80.36
+us-shein-beauty_and_health-4267.csv,rank-sub,3428,80.36
+us-shein-beauty_and_health-4267.csv,goods-title-link,39,0.91
+us-shein-curve-2849.csv,color-count,1478,51.9
+us-shein-curve-2849.csv,goods-title-link--jump,2809,98.63
+us-shein-curve-2849.csv,goods-title-link--jump href,2809,98.63
+us-shein-curve-2849.csv,rank-title,2316,81.32
+us-shein-curve-2849.csv,rank-sub,2316,81.32
+us-shein-curve-2849.csv,price,1,0.04
+us-shein-curve-2849.csv,discount,80,2.81
+us-shein-curve-2849.csv,selling_proposition,555,19.49
+us-shein-curve-2849.csv,goods-title-link,40,1.4
+us-shein-electronics-4395.csv,goods-title-link--jump,4356,99.14
+us-shein-electronics-4395.csv,goods-title-link--jump href,4356,99.14
+us-shein-electronics-4395.csv,rank-title,3647,83.0
+us-shein-electronics-4395.csv,rank-sub,3647,83.0
+us-shein-electronics-4395.csv,price,0,0.0
+us-shein-electronics-4395.csv,discount,2869,65.29
+us-shein-electronics-4395.csv,selling_proposition,1227,27.92
+us-shein-electronics-4395.csv,color-count,3256,74.1
+us-shein-electronics-4395.csv,goods-title-link,38,0.86
+us-shein-home_and_kitchen-3719.csv,goods-title-link,0,0.0
+us-shein-home_and_kitchen-3719.csv,rank-title,2630,70.72
+us-shein-home_and_kitchen-3719.csv,rank-sub,2630,70.72
+us-shein-home_and_kitchen-3719.csv,price,0,0.0
+us-shein-home_and_kitchen-3719.csv,selling_proposition,1258,33.83
+us-shein-home_and_kitchen-3719.csv,discount,2125,57.14
+us-shein-home_textile-3883.csv,goods-title-link--jump,3843,99.0
+us-shein-home_textile-3883.csv,goods-title-link--jump href,3843,99.0
+us-shein-home_textile-3883.csv,rank-title,3357,86.48
+us-shein-home_textile-3883.csv,rank-sub,3357,86.48
+us-shein-home_textile-3883.csv,price,0,0.0
+us-shein-home_textile-3883.csv,color-count,2705,69.68
+us-shein-home_textile-3883.csv,selling_proposition,1085,27.95
+us-shein-home_textile-3883.csv,discount,2413,62.16
+us-shein-home_textile-3883.csv,goods-title-link,39,1.0
+us-shein-jewelry_and_accessories-3548.csv,goods-title-link--jump,3508,98.9
+us-shein-jewelry_and_accessories-3548.csv,goods-title-link--jump href,3508,98.9
+us-shein-jewelry_and_accessories-3548.csv,rank-title,2831,79.81
+us-shein-jewelry_and_accessories-3548.csv,rank-sub,2831,79.81
+us-shein-jewelry_and_accessories-3548.csv,price,0,0.0
+us-shein-jewelry_and_accessories-3548.csv,selling_proposition,811,22.86
+us-shein-jewelry_and_accessories-3548.csv,discount,1621,45.7
+us-shein-jewelry_and_accessories-3548.csv,goods-title-link,39,1.1
+us-shein-kids-4314.csv,color-count,2947,68.33
+us-shein-kids-4314.csv,goods-title-link--jump,4274,99.1
+us-shein-kids-4314.csv,goods-title-link--jump href,4274,99.1
+us-shein-kids-4314.csv,rank-title,3530,81.85
+us-shein-kids-4314.csv,rank-sub,3530,81.85
+us-shein-kids-4314.csv,price,0,0.0
+us-shein-kids-4314.csv,discount,51,1.18
+us-shein-kids-4314.csv,selling_proposition,878,20.36
+us-shein-kids-4314.csv,goods-title-link,39,0.9
+us-shein-mens_clothes-1891.csv,color-count,749,39.63
+us-shein-mens_clothes-1891.csv,goods-title-link,1,0.05
+us-shein-mens_clothes-1891.csv,selling_proposition,613,32.43
+us-shein-mens_clothes-1891.csv,price,1,0.05
+us-shein-mens_clothes-1891.csv,discount,30,1.59
+us-shein-mens_clothes-1891.csv,rank-title,1330,70.37
+us-shein-mens_clothes-1891.csv,rank-sub,1330,70.37
+us-shein-office_and_school_supplies-4233.csv,goods-title-link--jump,4193,99.08
+us-shein-office_and_school_supplies-4233.csv,goods-title-link--jump href,4193,99.08
+us-shein-office_and_school_supplies-4233.csv,rank-title,3573,84.43
+us-shein-office_and_school_supplies-4233.csv,rank-sub,3573,84.43
+us-shein-office_and_school_supplies-4233.csv,price,0,0.0
+us-shein-office_and_school_supplies-4233.csv,discount,2582,61.01
+us-shein-office_and_school_supplies-4233.csv,selling_proposition,1274,30.1
+us-shein-office_and_school_supplies-4233.csv,goods-title-link,39,0.92
+us-shein-pet_supplies-4083.csv,goods-title-link--jump,4042,99.02
+us-shein-pet_supplies-4083.csv,goods-title-link--jump href,4042,99.02
+us-shein-pet_supplies-4083.csv,selling_proposition,1619,39.66
+us-shein-pet_supplies-4083.csv,price,0,0.0
+us-shein-pet_supplies-4083.csv,blackfridaybelts-bg src,1862,45.61
+us-shein-pet_supplies-4083.csv,blackfridaybelts-content,1862,45.61
+us-shein-pet_supplies-4083.csv,rank-title,3537,86.65
+us-shein-pet_supplies-4083.csv,rank-sub,3537,86.65
+us-shein-pet_supplies-4083.csv,discount,1112,27.24
+us-shein-pet_supplies-4083.csv,color-count,3601,88.22
+us-shein-pet_supplies-4083.csv,goods-title-link,40,0.98
+us-shein-shoes-4381.csv,color-count,2200,50.23
+us-shein-shoes-4381.csv,goods-title-link--jump,4341,99.11
+us-shein-shoes-4381.csv,goods-title-link--jump href,4341,99.11
+us-shein-shoes-4381.csv,rank-title,3106,70.91
+us-shein-shoes-4381.csv,rank-sub,3106,70.91
+us-shein-shoes-4381.csv,price,0,0.0
+us-shein-shoes-4381.csv,discount,131,2.99
+us-shein-shoes-4381.csv,selling_proposition,1581,36.1
+us-shein-shoes-4381.csv,goods-title-link,39,0.89
+us-shein-sports_and_outdoors-3853.csv,color-count,2637,68.46
+us-shein-sports_and_outdoors-3853.csv,blackfridaybelts-bg src,2281,59.22
+us-shein-sports_and_outdoors-3853.csv,blackfridaybelts-content,2281,59.22
+us-shein-sports_and_outdoors-3853.csv,goods-title-link--jump,3813,98.99
+us-shein-sports_and_outdoors-3853.csv,goods-title-link--jump href,3813,98.99
+us-shein-sports_and_outdoors-3853.csv,rank-title,2666,69.21
+us-shein-sports_and_outdoors-3853.csv,rank-sub,2666,69.21
+us-shein-sports_and_outdoors-3853.csv,price,0,0.0
+us-shein-sports_and_outdoors-3853.csv,discount,627,16.28
+us-shein-sports_and_outdoors-3853.csv,selling_proposition,1359,35.28
+us-shein-sports_and_outdoors-3853.csv,goods-title-link,39,1.01
+us-shein-swimwear-3761.csv,color-count,1854,49.31
+us-shein-swimwear-3761.csv,goods-title-link--jump,3720,98.94
+us-shein-swimwear-3761.csv,goods-title-link--jump href,3720,98.94
+us-shein-swimwear-3761.csv,price,0,0.0
+us-shein-swimwear-3761.csv,rank-title,3166,84.2
+us-shein-swimwear-3761.csv,rank-sub,3166,84.2
+us-shein-swimwear-3761.csv,discount,219,5.82
+us-shein-swimwear-3761.csv,goods-title-link,40,1.06
+us-shein-tools_and_home_improvement-3903.csv,goods-title-link--jump,3864,99.03
+us-shein-tools_and_home_improvement-3903.csv,goods-title-link--jump href,3864,99.03
+us-shein-tools_and_home_improvement-3903.csv,rank-title,3082,78.99
+us-shein-tools_and_home_improvement-3903.csv,rank-sub,3082,78.99
+us-shein-tools_and_home_improvement-3903.csv,price,0,0.0
+us-shein-tools_and_home_improvement-3903.csv,selling_proposition,1563,40.06
+us-shein-tools_and_home_improvement-3903.csv,discount,2045,52.41
+us-shein-tools_and_home_improvement-3903.csv,goods-title-link,38,0.97
+us-shein-toys_and_games-3577.csv,rank-title,2993,83.7
+us-shein-toys_and_games-3577.csv,rank-sub,2993,83.7
+us-shein-toys_and_games-3577.csv,price,0,0.0
+us-shein-toys_and_games-3577.csv,selling_proposition,1273,35.6
+us-shein-toys_and_games-3577.csv,discount,2066,57.77
+us-shein-toys_and_games-3577.csv,goods-title-link,12,0.34
+us-shein-underwear_and_sleepwear-4019.csv,goods-title-link--jump,3979,99.03
+us-shein-underwear_and_sleepwear-4019.csv,goods-title-link--jump href,3979,99.03
+us-shein-underwear_and_sleepwear-4019.csv,selling_proposition,1272,31.66
+us-shein-underwear_and_sleepwear-4019.csv,price,0,0.0
+us-shein-underwear_and_sleepwear-4019.csv,discount,967,24.07
+us-shein-underwear_and_sleepwear-4019.csv,rank-title,2884,71.78
+us-shein-underwear_and_sleepwear-4019.csv,rank-sub,2884,71.78
+us-shein-underwear_and_sleepwear-4019.csv,color-count,2753,68.52
+us-shein-underwear_and_sleepwear-4019.csv,goods-title-link,39,0.97
+us-shein-womens_clothing-4620.csv,product-locatelabels-img src,997,21.58
+us-shein-womens_clothing-4620.csv,color-count,2204,47.72
+us-shein-womens_clothing-4620.csv,goods-title-link,0,0.0
+us-shein-womens_clothing-4620.csv,rank-title,3563,77.14
+us-shein-womens_clothing-4620.csv,rank-sub,3563,77.14
+us-shein-womens_clothing-4620.csv,price,0,0.0
+us-shein-womens_clothing-4620.csv,discount,1867,40.42
+us-shein-womens_clothing-4620.csv,selling_proposition,1167,25.27
